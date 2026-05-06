@@ -1,0 +1,2 @@
+# whatsapp-bot
+{   "name": "whatsapp-bot",   "version": "1.0.0",   "main": "index.js",   "scripts": {     "start": "node index.js"   },   "dependencies": {     "@whiskeysockets/baileys": "^6.7.0",     "qrcode-terminal": "^0.12.0"   } }
